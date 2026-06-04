@@ -1,2 +1,6 @@
-great eden macro with great features like auto biome randomizer and controller and more.
-download tesseract ocr for eden detection. Macro will still work but without it clipping wont work and auto roll wont be turned back on
+# The Greatest Eden macro yet...
+Go to Releases to download the macro
+
+**This Macro Offers** Eden Contracting, Biome Detection, Auto Biome Randomizer & Strange Controller, Auto Pop in Rare Biomes (won't path back to Eden), Blackout Mode (blacks out your screen, macro still works), Auto Clipping (Clip your Eden Pull) and more...
+
+Pathing coming soon
